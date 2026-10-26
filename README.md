@@ -47,6 +47,8 @@ O desenvolvedor não mantém histórico das coordenadas utilizadas pelo usuário
 
 Dependendo das configurações do Android, o usuário poderá conceder acesso à localização precisa ou apenas aproximada.
 
+As coordenadas geográficas precisas obtidas via GNSS são processadas exclusivamente de forma local no dispositivo e não são fornecidas às requisições de publicidade.
+
 ---
 
 # 3. Processamento local das informações
@@ -100,6 +102,7 @@ Essas informações destinam-se apenas ao funcionamento normal do aplicativo e p
 
 - preferências de configuração;
 - opções de interface;
+- locais e coordenadas salvos como favoritos pelo usuário (armazenados exclusivamente no banco de dados local do dispositivo);
 - estado local da compra do recurso **Remover anúncios**;
 - outras configurações necessárias para preservar a experiência de uso.
 
@@ -123,9 +126,12 @@ Essas informações podem incluir, entre outras:
 - informações técnicas do dispositivo;
 - diagnósticos;
 - informações de desempenho;
+- interações do usuário com anúncios e com o aplicativo;
 - localização aproximada derivada do endereço IP, quando aplicável.
 
-O desenvolvedor não controla a coleta realizada pelo Google nem possui acesso direto às informações coletadas pelos serviços de publicidade.
+O desenvolvedor não controla a coleta realizada pelo Google nem possui acesso direto às informações coletadas pelos serviços de publicidade. As coordenadas precisas de localização do dispositivo obtidas pelo aplicativo não são repassadas aos serviços de publicidade.
+
+Para gerenciar a coleta de consentimento em regiões onde isso é exigido pelas regras de privacidade, o aplicativo utiliza a Plataforma de Mensagens para Usuários (Google User Messaging Platform - UMP). Quando aplicável e exigido pelo status da plataforma, uma opção de menu correspondente ("Opções de privacidade") é disponibilizada nas configurações do aplicativo para que o usuário possa revisar ou alterar suas escolhas de consentimento.
 
 Para mais informações, consulte:
 
@@ -311,7 +317,13 @@ The developer does not maintain a history of the user's geographic coordinates.
 
 Depending on Android settings, users may grant access to precise or approximate location.
 
-Coordinates are processed locally by the application whenever technically possible.
+Precise geographic coordinates obtained via GNSS are processed exclusively locally on the device and are not supplied to advertising requests.
+
+---
+
+# 3. Local information processing
+
+Whenever technically possible, information is processed directly on the user's device.
 
 This includes, among other functions:
 
@@ -325,7 +337,7 @@ The application does not maintain proprietary infrastructure for remotely proces
 
 ---
 
-# 3. Voluntary sharing
+# 4. Voluntary sharing
 
 The application allows users to copy or share geographic coordinates using Android's standard mechanisms.
 
@@ -352,7 +364,7 @@ The developer has no control over how third-party services process shared inform
 
 ---
 
-# 4. Local storage
+# 5. Local storage
 
 The application may store certain information locally on the device using Android storage mechanisms.
 
@@ -360,6 +372,7 @@ This information may include:
 
 - application preferences;
 - interface settings;
+- user-saved favorite places and coordinates (stored exclusively in the device's local database);
 - the local status of the **Remove Ads** purchase;
 - additional configuration required for normal application operation.
 
@@ -369,7 +382,7 @@ Removing application data or uninstalling the application may remove these local
 
 ---
 
-# 5. Advertising
+# 6. Advertising
 
 The free version of the application uses **Google Mobile Ads (AdMob)**.
 
@@ -383,9 +396,12 @@ Such information may include, among others:
 - device information;
 - diagnostics;
 - performance information;
+- user interactions with ads and the application;
 - approximate location derived from the IP address, when applicable.
 
-The developer does not control Google's data collection practices and does not have direct access to information collected by AdMob.
+The developer does not control Google's data collection practices and does not have direct access to information collected by AdMob. Precise device location coordinates accessed by the application are not provided to advertising services.
+
+To manage privacy consent in regions where required, the application utilizes Google's User Messaging Platform (UMP). When required by the platform status, a corresponding "Privacy options" entry point is made available in the application settings so users can review or update their consent choices.
 
 For more information:
 
@@ -397,7 +413,7 @@ For more information:
 
 ---
 
-# 6. In-app purchases
+# 7. In-app purchases
 
 The optional **Remove Ads** feature is provided through **Google Play Billing**.
 
@@ -416,7 +432,7 @@ Only the local information necessary to preserve the purchase state may be store
 
 ---
 
-# 7. Third-party services
+# 8. Third-party services
 
 The application may interact with services provided by third parties, including Android and Google services.
 
@@ -434,7 +450,7 @@ The processing performed by these services is governed by their own policies.
 
 ---
 
-# 8. Security
+# 9. Security
 
 Reasonable measures are adopted to protect information processed by the application.
 
@@ -442,7 +458,7 @@ However, no electronic storage, transmission or processing method can guarantee 
 
 ---
 
-# 9. Data retention
+# 10. Data retention
 
 As a general rule, the application does not maintain proprietary backend servers for storing users' personal information.
 
@@ -452,7 +468,7 @@ Locally stored information remains available until removed by the user, by clear
 
 ---
 
-# 10. User rights
+# 11. User rights
 
 Users may, at any time:
 
@@ -462,17 +478,21 @@ Users may, at any time:
 - manage advertising identifiers when supported;
 - configure additional privacy preferences through Android and their Google Account.
 
+Some third-party services may provide additional controls directly on their own platforms.
+
 ---
 
-# 11. Children's privacy
+# 12. Children's privacy
 
 The application is not specifically directed to children under 13 years of age.
 
 The developer does not intentionally collect personal information from children.
 
+If inadvertent processing of information in violation of applicable law is identified, reasonable measures may be taken to rectify it, where technically feasible.
+
 ---
 
-# 12. Changes to this Privacy Policy
+# 13. Changes to this Privacy Policy
 
 This Privacy Policy may be updated periodically to reflect:
 
@@ -487,7 +507,7 @@ Continued use of the application after publication of an updated version indicat
 
 ---
 
-# 13. Contact
+# 14. Contact
 
 For questions, suggestions or requests related to this Privacy Policy:
 
@@ -495,7 +515,7 @@ For questions, suggestions or requests related to this Privacy Policy:
 
 ---
 
-# 14. Transparency
+# 15. Transparency
 
 **Meu Endereço Geográfico** is an independent application designed to assist users in viewing, converting and sharing geographic coordinates.
 
@@ -562,6 +582,8 @@ El desarrollador no mantiene un historial de las coordenadas utilizadas por el u
 
 Dependiendo de la configuración de Android, el usuario podrá conceder acceso a la ubicación precisa o únicamente a la aproximada.
 
+Las coordenadas geográficas precisas obtenidas a través de GNSS se procesan exclusivamente de forma local en el dispositivo y no se suministran a las solicitudes de publicidad.
+
 ---
 # 3. Procesamiento local de la información
 
@@ -612,6 +634,7 @@ Esta información se utiliza únicamente para el funcionamiento normal de la apl
 
 - preferencias de configuración;
 - opciones de la interfaz;
+- lugares y coordenadas guardados como favoritos por el usuario (almacenados exclusivamente en la base de datos local del dispositivo);
 - estado local de la compra de la función **Eliminar anuncios**;
 - otras configuraciones necesarias para preservar la experiencia de uso.
 
@@ -634,9 +657,12 @@ Esta información puede incluir, entre otros datos:
 - información técnica del dispositivo;
 - datos de diagnóstico;
 - información sobre el rendimiento;
+- interacciones del usuario con anuncios y con la aplicación;
 - ubicación aproximada derivada de la dirección IP, cuando corresponda.
 
-El desarrollador no controla la recopilación de datos realizada por Google ni tiene acceso directo a la información recopilada por los servicios publicitarios.
+El desarrollador no controla la recopilación de datos realizada por Google ni tiene acceso directo a la información recopilada por los servicios publicitarios. Las coordenadas precisas de ubicación del dispositivo obtenidas por la aplicación no se facilitan a los servicios de publicidad.
+
+Para gestionar la obtención de consentimiento en regiones donde así lo exijan las normativas de privacidad, la aplicación utiliza la Plataforma de Mensajes para Usuarios de Google (Google User Messaging Platform - UMP). Cuando corresponda y lo requiera el estado de la plataforma, se habilitará la opción correspondiente ("Opciones de privacidad") en la configuración de la aplicación para que el usuario pueda revisar o modificar sus elecciones de consentimiento.
 
 Para obtener más información, consulte:
 
