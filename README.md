@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-**Última atualização:** 27 de julho de 2026
+**Última atualização:** 1 de dezembro de 2026
 
 Esta Política de Privacidade descreve como o aplicativo **Meu Endereço Geográfico**, desenvolvido por **Marovisk**, acessa, utiliza, processa e, quando aplicável, compartilha informações durante sua utilização.
 
@@ -47,7 +47,7 @@ O desenvolvedor não mantém histórico das coordenadas utilizadas pelo usuário
 
 Dependendo das configurações do Android, o usuário poderá conceder acesso à localização precisa ou apenas aproximada.
 
-As coordenadas geográficas precisas obtidas via GNSS são processadas exclusivamente de forma local no dispositivo e não são fornecidas às requisições de publicidade.
+As coordenadas precisas obtidas pela funcionalidade geográfica são processadas no dispositivo. Durante o uso dessa funcionalidade, a posição e a estimativa de precisão podem ser atualizadas continuamente. A localização aproximada pode não ser suficiente para identificar um ponto geográfico específico. O código da funcionalidade geográfica do MEG não fornece essas coordenadas às requisições de anúncios. Os serviços e SDKs de terceiros podem tratar informações conforme descrito nas seções 6 e 8.
 
 ---
 
@@ -114,32 +114,29 @@ A remoção dos dados do aplicativo ou sua desinstalação poderá eliminar essa
 
 # 6. Publicidade
 
-A versão gratuita do aplicativo utiliza o serviço **Google Mobile Ads (AdMob)** para exibição de anúncios.
+A versão gratuita do aplicativo utiliza o **Google Mobile Ads (AdMob)** para exibir anúncios. A compra opcional de remoção de anúncios desativa sua exibição; isso não equivale à exclusão de dados anteriormente tratados nem impede necessariamente o funcionamento de outros serviços do Google.
 
-Esse serviço é fornecido pelo Google e poderá coletar determinadas informações diretamente, de acordo com suas próprias políticas de privacidade e termos de uso.
+Conforme a documentação do fornecedor, o SDK de publicidade pode coletar e compartilhar dados para exibir e medir anúncios, analisar o uso e desempenho do app e prevenir fraudes e abusos. Esses dados podem incluir:
 
-Essas informações podem incluir, entre outras:
+- endereço IP e localização aproximada inferida a partir dele;
+- identificadores publicitários, identificadores do dispositivo e outros identificadores aplicáveis;
+- informações técnicas do dispositivo e interações com o app e os anúncios;
+- registros de falhas (crash logs), diagnósticos e informações de desempenho.
 
-- identificadores de publicidade;
-- identificadores do dispositivo;
-- endereço IP;
-- informações técnicas do dispositivo;
-- diagnósticos;
-- informações de desempenho;
-- interações do usuário com anúncios e com o aplicativo;
-- localização aproximada derivada do endereço IP, quando aplicável.
+O código geográfico do MEG não envia suas coordenadas precisas às requisições de anúncios. O tratamento interno dos serviços de terceiros é descrito pelos respectivos fornecedores; o desenvolvedor não tem acesso direto a todos os dados individuais tratados por esses serviços.
 
-O desenvolvedor não controla a coleta realizada pelo Google nem possui acesso direto às informações coletadas pelos serviços de publicidade. As coordenadas precisas de localização do dispositivo obtidas pelo aplicativo não são repassadas aos serviços de publicidade.
+O aplicativo utiliza a plataforma **Google User Messaging Platform (UMP)** para apresentar mensagens e gerenciar escolhas de privacidade conforme a região e a situação do usuário. Quando exigido pelo UMP, o item **Opções de privacidade** fica disponível nas configurações para consultar ou modificar essas escolhas.
 
-Para gerenciar a coleta de consentimento em regiões onde isso é exigido pelas regras de privacidade, o aplicativo utiliza a Plataforma de Mensagens para Usuários (Google User Messaging Platform - UMP). Quando aplicável e exigido pelo status da plataforma, uma opção de menu correspondente ("Opções de privacidade") é disponibilizada nas configurações do aplicativo para que o usuário possa revisar ou alterar suas escolhas de consentimento.
+Nas regiões em que a mensagem europeia é aplicável, o usuário pode gerenciar o consentimento conforme as opções apresentadas. Nos estados dos EUA abrangidos pela mensagem de privacidade, o usuário pode recusar a venda ou o compartilhamento de dados para fins publicitários e revisar sua escolha posteriormente. O UMP registra sinais de privacidade, inclusive no padrão Global Privacy Platform (GPP) quando aplicável, para uso pelos serviços de publicidade compatíveis.
+
+A recusa de publicidade personalizada ou de venda/compartilhamento não significa necessariamente ausência de anúncios ou interrupção de toda coleta de dados, por exemplo, para segurança e prevenção de fraudes.
 
 Para mais informações, consulte:
 
-- Google Privacy Policy:
-  https://policies.google.com/privacy
-
-- Google Ads Policy:
-  https://policies.google.com/technologies/ads
+- [Política de Privacidade do Google](https://policies.google.com/privacy)
+- [Como o Google utiliza informações de apps e sites parceiros](https://policies.google.com/technologies/partner-sites)
+- [Tecnologias de publicidade do Google](https://policies.google.com/technologies/ads)
+- [Controles de anúncios do Google](https://myadcenter.google.com/)
 
 ---
 
@@ -158,7 +155,7 @@ O aplicativo não coleta nem armazena:
 
 Após uma compra válida, o aplicativo consulta o estado da aquisição utilizando os mecanismos oficiais da Google Play para restaurar ou manter o acesso ao recurso adquirido.
 
-Para preservar esse estado durante o uso normal do aplicativo, pode ser armazenada localmente apenas a informação necessária para indicar que a compra foi reconhecida.
+O Google Play Billing pode fornecer ao aplicativo informações sobre o produto adquirido, o estado da compra e o identificador (token) da transação necessários ao reconhecimento e à restauração da aquisição. O estado de acesso ao recurso pode ser preservado localmente. O MEG não possui servidor próprio de pagamentos nem oferece criação de contas ou login próprio. A compra única de remoção de anúncios não é uma assinatura. O Google trata os dados da transação conforme suas políticas.
 
 ---
 
@@ -176,13 +173,15 @@ Entre eles podem estar:
 - Google Mobile Ads (AdMob);
 - compartilhamento nativo do Android.
 
-O tratamento realizado por esses serviços é regido por suas respectivas políticas e não por esta Política de Privacidade.
+Os fornecedores tratam dados conforme suas respectivas políticas. Esta Política descreve também a utilização desses serviços pelo MEG, sem limitar os direitos do usuário nem as responsabilidades aplicáveis ao desenvolvedor. A plataforma Google UMP integra os recursos de privacidade utilizados pelo aplicativo.
 
 ---
 
 # 9. Segurança das informações
 
 O desenvolvedor adota medidas razoáveis para proteger as informações tratadas pelo aplicativo, considerando as características da plataforma Android e os recursos utilizados.
+
+Conforme a documentação do Google, os dados coletados pelo SDK de publicidade são protegidos em trânsito por criptografia TLS. Isso não equivale a uma garantia de criptografia de todos os dados armazenados localmente.
 
 Entretanto, nenhum método de armazenamento eletrônico, processamento ou transmissão de dados pode ser considerado absolutamente seguro.
 
@@ -196,7 +195,9 @@ Como regra geral, o aplicativo não mantém servidores próprios para armazename
 
 As informações utilizadas durante o funcionamento normal permanecem, sempre que possível, apenas no dispositivo do usuário.
 
-Os dados armazenados localmente permanecem disponíveis até que sejam removidos pelo próprio usuário, pela limpeza dos dados do aplicativo, pela desinstalação ou por alterações realizadas pelo sistema Android.
+Os dados armazenados localmente permanecem disponíveis até que sejam removidos pelo próprio usuário, pela limpeza dos dados do aplicativo, pela desinstalação ou por alterações realizadas pelo sistema Android. Os favoritos podem ser excluídos no aplicativo. A limpeza de dados pode remover preferências e favoritos locais, mas não exclui necessariamente registros de compras ou informações já tratadas pelo Google.
+
+Os serviços de terceiros podem conservar informações de acordo com suas finalidades, políticas e obrigações legais. O desenvolvedor não estabelece um prazo único de retenção para esses serviços. Consulte também a [política de retenção de dados do Google](https://policies.google.com/technologies/retention).
 
 ---
 
@@ -210,17 +211,19 @@ O usuário poderá, a qualquer momento:
 - redefinir ou gerenciar identificadores de publicidade, quando disponíveis;
 - configurar preferências relacionadas à privacidade por meio do Android e da Conta Google.
 
-Alguns serviços de terceiros poderão oferecer controles adicionais diretamente em suas próprias plataformas.
+O usuário também pode revisar as escolhas no item Opções de privacidade, quando disponibilizado pelo UMP, e excluir os favoritos locais. Para exercer direitos de acesso, correção, exclusão ou outros direitos previstos na legislação aplicável, pode utilizar o contato da seção 14. O MEG não oferece um portal próprio de exclusão de dados de terceiros, e o desenvolvedor não pode garantir a exclusão direta de registros sob controle exclusivo desses serviços. As solicitações serão avaliadas conforme a legislação aplicável e as informações efetivamente sob controle do desenvolvedor, com orientação sobre os canais do fornecedor quando pertinente. Consulte também os [controles de privacidade da Conta Google](https://myaccount.google.com/data-and-privacy).
 
 ---
 
 # 12. Privacidade de crianças
 
-O aplicativo não foi desenvolvido especificamente para crianças menores de 13 anos.
+O MEG é destinado ao público adulto (18 anos ou mais), conforme seu público-alvo declarado no Google Play. Não é desenvolvido para crianças ou adolescentes.
 
-O desenvolvedor não coleta intencionalmente dados pessoais de crianças.
+O Google Play oferece mecanismos de restrição de acesso a menores identificados pela plataforma. Quando aplicada ao MEG, essa restrição pode limitar a pesquisa, o download e as compras na loja, mas não assegura a identificação de todos os menores nem o bloqueio de todas as instalações existentes.
 
-Caso seja identificado o tratamento involuntário de informações em desacordo com a legislação aplicável, medidas razoáveis poderão ser adotadas para sua correção, quando tecnicamente possível.
+A versão atual do MEG não realiza verificação de idade própria nem integra a API Play Age Signals. As escolhas de privacidade do UMP não equivalem à verificação de idade ou à autorização parental.
+
+O desenvolvedor não busca intencionalmente coletar dados pessoais de crianças ou adolescentes. Se um responsável identificar uso por menor ou possível tratamento inadequado de dados, poderá entrar em contato pelo endereço da seção 14. As solicitações serão avaliadas e serão adotadas as medidas cabíveis conforme a legislação aplicável.
 
 ---
 
@@ -235,7 +238,7 @@ Esta Política de Privacidade poderá ser atualizada periodicamente para refleti
 
 A data da última atualização será informada no início deste documento.
 
-O uso continuado do aplicativo após a publicação de uma versão atualizada desta Política representa a ciência da versão vigente.
+Quando exigido pela legislação aplicável, serão utilizados os mecanismos pertinentes de aviso ou consentimento. A publicação desta Política não substitui o consentimento quando ele for necessário.
 
 ---
 
@@ -270,7 +273,7 @@ Em atividades críticas, operacionais ou de emergência, recomenda-se sempre con
 
 # Privacy Policy
 
-**Last updated:** July 27, 2026
+**Last updated:** December 1, 2026
 
 This Privacy Policy describes how the **Meu Endereço Geográfico** application, developed by **Marovisk**, accesses, uses, processes and, where applicable, shares information during its operation.
 
@@ -317,7 +320,7 @@ The developer does not maintain a history of the user's geographic coordinates.
 
 Depending on Android settings, users may grant access to precise or approximate location.
 
-Precise geographic coordinates obtained via GNSS are processed exclusively locally on the device and are not supplied to advertising requests.
+Precise coordinates obtained by the geographic feature are processed on the device. While this feature is in use, the position and estimated accuracy may be updated continuously. Approximate location may be insufficient to identify a specific geographic point. MEG's geographic feature code does not supply these coordinates to ad requests. Third-party services and SDKs may process information as described in sections 6 and 8.
 
 ---
 
@@ -384,32 +387,29 @@ Removing application data or uninstalling the application may remove these local
 
 # 6. Advertising
 
-The free version of the application uses **Google Mobile Ads (AdMob)**.
+The free version of the application uses **Google Mobile Ads (AdMob)** to display ads. The optional ad-removal purchase disables ad display; this does not delete previously processed data or necessarily stop other Google services from operating.
 
-AdMob is operated by Google and may collect certain technical information in accordance with Google's own Privacy Policy.
+According to the provider's documentation, the advertising SDK may collect and share data to display and measure ads, analyze app usage and performance, and prevent fraud and abuse. These data may include:
 
-Such information may include, among others:
+- IP address and approximate location inferred from it;
+- advertising identifiers, device identifiers and other applicable identifiers;
+- technical device information and interactions with the app and ads;
+- crash logs, diagnostics and performance information.
 
-- advertising identifiers;
-- device identifiers;
-- IP address;
-- device information;
-- diagnostics;
-- performance information;
-- user interactions with ads and the application;
-- approximate location derived from the IP address, when applicable.
+MEG's geographic feature code does not send its precise coordinates to ad requests. The internal processing of third-party services is described by their respective providers; the developer does not have direct access to all individual data processed by these services.
 
-The developer does not control Google's data collection practices and does not have direct access to information collected by AdMob. Precise device location coordinates accessed by the application are not provided to advertising services.
+The application uses the **Google User Messaging Platform (UMP)** to display messages and manage privacy choices according to the user's region and circumstances. When required by UMP, the **Privacy options** entry point is available in the settings to review or change those choices.
 
-To manage privacy consent in regions where required, the application utilizes Google's User Messaging Platform (UMP). When required by the platform status, a corresponding "Privacy options" entry point is made available in the application settings so users can review or update their consent choices.
+In regions where the European privacy message applies, users can manage consent through the options presented. In US states covered by the privacy message, users can opt out of the sale or sharing of data for advertising purposes and review their choice later. UMP records privacy signals, including the Global Privacy Platform (GPP) standard where applicable, for use by compatible advertising services.
+
+Opting out of personalized advertising or sale/sharing does not necessarily remove ads or stop all data collection, for example for security and fraud prevention.
 
 For more information:
 
-- Google Privacy Policy:
-  https://policies.google.com/privacy
-
-- Google Ads Policy:
-  https://policies.google.com/technologies/ads
+- [Google Privacy Policy](https://policies.google.com/privacy)
+- [How Google uses information from partner apps and sites](https://policies.google.com/technologies/partner-sites)
+- [Google advertising technologies](https://policies.google.com/technologies/ads)
+- [Google ad controls](https://myadcenter.google.com/)
 
 ---
 
@@ -428,7 +428,7 @@ The application does not collect or store:
 
 After a valid purchase, the application checks the purchase status using Google Play Billing mechanisms in order to restore or maintain access to purchased features.
 
-Only the local information necessary to preserve the purchase state may be stored on the device.
+Google Play Billing may provide the application with information about the purchased product, purchase status and transaction identifier (token) needed to recognize and restore the purchase. Access entitlement may be stored locally. MEG does not operate its own payment server or offer its own account creation or login. The one-time ad-removal purchase is not a subscription. Google processes transaction data under its own policies.
 
 ---
 
@@ -446,13 +446,15 @@ They may include:
 - Google Mobile Ads (AdMob);
 - Android native sharing.
 
-The processing performed by these services is governed by their own policies.
+Providers process data under their respective policies. This Policy also describes MEG's use of these services without limiting user rights or the developer's applicable responsibilities. Google UMP is part of the privacy features used by the application.
 
 ---
 
 # 9. Security
 
 Reasonable measures are adopted to protect information processed by the application.
+
+According to Google's documentation, data collected by the advertising SDK are protected in transit using TLS encryption. This does not guarantee encryption of all locally stored data.
 
 However, no electronic storage, transmission or processing method can guarantee absolute security.
 
@@ -464,7 +466,9 @@ As a general rule, the application does not maintain proprietary backend servers
 
 Whenever technically possible, information remains only on the user's own device.
 
-Locally stored information remains available until removed by the user, by clearing application data, by uninstalling the application or by Android system operations.
+Locally stored information remains available until removed by the user, by clearing application data, by uninstalling the application or by Android system operations. Favorites can be deleted in the app. Clearing app data may remove local preferences and favorites, but does not necessarily delete purchase records or information already processed by Google.
+
+Third-party services may retain information according to their purposes, policies and legal obligations. The developer does not set a single retention period for these services. See also [Google's data retention policy](https://policies.google.com/technologies/retention).
 
 ---
 
@@ -478,17 +482,19 @@ Users may, at any time:
 - manage advertising identifiers when supported;
 - configure additional privacy preferences through Android and their Google Account.
 
-Some third-party services may provide additional controls directly on their own platforms.
+Users can also review choices through Privacy options when made available by UMP, and delete locally stored favorites. To exercise access, correction, deletion or other rights under applicable law, users may use the contact in section 14. MEG does not offer its own portal for deleting third-party data, and the developer cannot guarantee direct deletion of records under the exclusive control of those services. Requests will be assessed according to applicable law and the information actually controlled by the developer, with guidance on provider channels where appropriate. See also [Google Account privacy controls](https://myaccount.google.com/data-and-privacy).
 
 ---
 
 # 12. Children's privacy
 
-The application is not specifically directed to children under 13 years of age.
+MEG is intended for adults (18 years of age or older), according to its declared target audience on Google Play. It is not designed for children or adolescents.
 
-The developer does not intentionally collect personal information from children.
+Google Play offers mechanisms to restrict access by minors identified by the platform. When applied to MEG, this restriction may limit searching, downloading and purchasing in the store, but does not ensure identification of every minor or blocking of all existing installations.
 
-If inadvertent processing of information in violation of applicable law is identified, reasonable measures may be taken to rectify it, where technically feasible.
+The current version of MEG does not perform its own age verification or integrate the Play Age Signals API. UMP privacy choices are not equivalent to age verification or parental authorization.
+
+The developer does not intentionally seek to collect personal data from children or adolescents. If a parent or guardian identifies use by a minor or potentially inappropriate data processing, they may contact the address in section 14. Requests will be assessed and appropriate measures taken in accordance with applicable law.
 
 ---
 
@@ -503,7 +509,7 @@ This Privacy Policy may be updated periodically to reflect:
 
 The latest revision date is displayed at the beginning of this document.
 
-Continued use of the application after publication of an updated version indicates awareness of the current version of this Policy.
+Where required by applicable law, appropriate notice or consent mechanisms will be used. Publication of this Policy does not replace consent where it is required.
 
 ---
 
@@ -537,7 +543,7 @@ For critical, operational or emergency activities, users should always confirm t
 
 # Política de Privacidad
 
-**Última actualización:** 27 de julio de 2026
+**Última actualización:** 1 de diciembre de 2026
 
 Esta Política de Privacidad describe cómo la aplicación **Meu Endereço Geográfico**, desarrollada por **Marovisk**, accede a la información, la utiliza, la procesa y, cuando corresponde, la comparte durante su uso.
 
@@ -582,7 +588,7 @@ El desarrollador no mantiene un historial de las coordenadas utilizadas por el u
 
 Dependiendo de la configuración de Android, el usuario podrá conceder acceso a la ubicación precisa o únicamente a la aproximada.
 
-Las coordenadas geográficas precisas obtenidas a través de GNSS se procesan exclusivamente de forma local en el dispositivo y no se suministran a las solicitudes de publicidad.
+Las coordenadas precisas obtenidas por la función geográfica se procesan en el dispositivo. Durante el uso de esta función, la posición y la estimación de precisión pueden actualizarse continuamente. La ubicación aproximada puede resultar insuficiente para identificar un punto geográfico específico. El código de la función geográfica de MEG no proporciona estas coordenadas a las solicitudes de anuncios. Los servicios y SDK de terceros pueden tratar información según lo descrito en las secciones 6 y 8.
 
 ---
 # 3. Procesamiento local de la información
@@ -645,31 +651,29 @@ Borrar los datos de la aplicación o desinstalarla puede eliminar esta informaci
 ---
 # 6. Publicidad
 
-La versión gratuita de la aplicación utiliza el servicio **Google Mobile Ads (AdMob)** para mostrar anuncios.
+La versión gratuita de la aplicación utiliza **Google Mobile Ads (AdMob)** para mostrar anuncios. La compra opcional para eliminar anuncios desactiva su visualización; esto no elimina los datos tratados anteriormente ni impide necesariamente el funcionamiento de otros servicios de Google.
 
-Este servicio es proporcionado por Google y puede recopilar determinada información directamente, de acuerdo con sus propias políticas de privacidad y condiciones de uso.
+Según la documentación del proveedor, el SDK publicitario puede recopilar y compartir datos para mostrar y medir anuncios, analizar el uso y el rendimiento de la aplicación y prevenir fraudes y abusos. Estos datos pueden incluir:
 
-Esta información puede incluir, entre otros datos:
+- dirección IP y ubicación aproximada inferida a partir de ella;
+- identificadores publicitarios, del dispositivo y otros identificadores aplicables;
+- información técnica del dispositivo e interacciones con la aplicación y los anuncios;
+- registros de fallos, diagnósticos e información sobre el rendimiento.
 
-- identificadores publicitarios;
-- identificadores del dispositivo;
-- dirección IP;
-- información técnica del dispositivo;
-- datos de diagnóstico;
-- información sobre el rendimiento;
-- interacciones del usuario con anuncios y con la aplicación;
-- ubicación aproximada derivada de la dirección IP, cuando corresponda.
+El código de la función geográfica de MEG no envía sus coordenadas precisas a las solicitudes de anuncios. Los respectivos proveedores describen el tratamiento interno de los servicios de terceros; el desarrollador no tiene acceso directo a todos los datos individuales tratados por estos servicios.
 
-El desarrollador no controla la recopilación de datos realizada por Google ni tiene acceso directo a la información recopilada por los servicios publicitarios. Las coordenadas precisas de ubicación del dispositivo obtenidas por la aplicación no se facilitan a los servicios de publicidad.
+La aplicación utiliza **Google User Messaging Platform (UMP)** para mostrar mensajes y gestionar las preferencias de privacidad según la región y las circunstancias del usuario. Cuando UMP lo exige, la opción **Opciones de privacidad** está disponible en la configuración para consultar o modificar dichas preferencias.
 
-Para gestionar la obtención de consentimiento en regiones donde así lo exijan las normativas de privacidad, la aplicación utiliza la Plataforma de Mensajes para Usuarios de Google (Google User Messaging Platform - UMP). Cuando corresponda y lo requiera el estado de la plataforma, se habilitará la opción correspondiente ("Opciones de privacidad") en la configuración de la aplicación para que el usuario pueda revisar o modificar sus elecciones de consentimiento.
+En las regiones donde sea aplicable el mensaje europeo de privacidad, el usuario puede gestionar el consentimiento mediante las opciones presentadas. En los estados de EE. UU. cubiertos por el mensaje de privacidad, el usuario puede rechazar la venta o el uso compartido de datos con fines publicitarios y revisar su elección posteriormente. UMP registra señales de privacidad, incluido el estándar Global Privacy Platform (GPP) cuando corresponda, para su uso por servicios publicitarios compatibles.
 
-Para obtener más información, consulte:
+Rechazar la publicidad personalizada o la venta o el uso compartido de datos no implica necesariamente la ausencia de anuncios ni la interrupción de toda recopilación de datos, por ejemplo, para seguridad y prevención del fraude.
 
-- Política de Privacidad de Google:
-  https://policies.google.com/privacy
-- Política de Publicidad de Google:
-  https://policies.google.com/technologies/ads
+Para más información:
+
+- [Política de Privacidad de Google](https://policies.google.com/privacy)
+- [Cómo utiliza Google la información de aplicaciones y sitios asociados](https://policies.google.com/technologies/partner-sites)
+- [Tecnologías publicitarias de Google](https://policies.google.com/technologies/ads)
+- [Controles de anuncios de Google](https://myadcenter.google.com/)
 
 ---
 # 7. Compras dentro de la aplicación
@@ -687,7 +691,7 @@ La aplicación no recopila ni almacena:
 
 Después de una compra válida, la aplicación consulta el estado de la adquisición mediante los mecanismos oficiales de Google Play para restaurar o mantener el acceso a la función adquirida.
 
-Para conservar ese estado durante el uso normal de la aplicación, solo puede almacenarse localmente la información necesaria para indicar que la compra ha sido reconocida.
+Google Play Billing puede proporcionar a la aplicación información sobre el producto adquirido, el estado de la compra y el identificador (token) de la transacción necesarios para reconocer y restaurar la compra. El estado de acceso a la función puede conservarse localmente. MEG no dispone de servidor de pagos propio ni ofrece creación de cuentas o inicio de sesión propios. La compra única para eliminar anuncios no es una suscripción. Google trata los datos de la transacción conforme a sus políticas.
 
 ---
 # 8. Servicios de terceros
@@ -704,12 +708,14 @@ Entre ellos pueden encontrarse:
 - Google Mobile Ads (AdMob);
 - la función nativa de compartir de Android.
 
-El tratamiento realizado por estos servicios se rige por sus respectivas políticas y no por esta Política de Privacidad.
+Los proveedores tratan los datos conforme a sus respectivas políticas. Esta Política también describe el uso de estos servicios por MEG, sin limitar los derechos del usuario ni las responsabilidades aplicables al desarrollador. Google UMP forma parte de las funciones de privacidad utilizadas por la aplicación.
 
 ---
 # 9. Seguridad de la información
 
 El desarrollador adopta medidas razonables para proteger la información tratada por la aplicación, teniendo en cuenta las características de la plataforma Android y los recursos utilizados.
+
+Según la documentación de Google, los datos recopilados por el SDK publicitario están protegidos durante su transmisión mediante cifrado TLS. Esto no garantiza el cifrado de todos los datos almacenados localmente.
 
 Sin embargo, ningún método de almacenamiento electrónico, procesamiento o transmisión de datos puede considerarse absolutamente seguro.
 
@@ -722,7 +728,9 @@ Como regla general, la aplicación no mantiene servidores propios para almacenar
 
 La información utilizada durante el funcionamiento normal permanece, siempre que sea posible, únicamente en el dispositivo del usuario.
 
-Los datos almacenados localmente permanecen disponibles hasta que sean eliminados por el propio usuario, mediante el borrado de los datos de la aplicación, su desinstalación o los cambios realizados por el sistema Android.
+Los datos almacenados localmente permanecen disponibles hasta que sean eliminados por el propio usuario, mediante el borrado de los datos de la aplicación, su desinstalación o los cambios realizados por el sistema Android. Los favoritos pueden eliminarse en la aplicación. Borrar los datos de la aplicación puede eliminar preferencias y favoritos locales, pero no elimina necesariamente los registros de compras ni la información ya tratada por Google.
+
+Los servicios de terceros pueden conservar información según sus finalidades, políticas y obligaciones legales. El desarrollador no establece un plazo único de conservación para estos servicios. Consulte también la [política de conservación de datos de Google](https://policies.google.com/technologies/retention).
 
 ---
 # 11. Derechos del usuario
@@ -735,16 +743,18 @@ El usuario puede, en cualquier momento:
 - restablecer o administrar los identificadores publicitarios, cuando estén disponibles;
 - configurar las preferencias relacionadas con la privacidad mediante Android y su cuenta de Google.
 
-Algunos servicios de terceros pueden ofrecer controles adicionales directamente en sus propias plataformas.
+El usuario también puede revisar sus preferencias en Opciones de privacidad cuando UMP las habilite y eliminar los favoritos locales. Para ejercer los derechos de acceso, rectificación, supresión u otros derechos previstos en la legislación aplicable, puede utilizar el contacto de la sección 14. MEG no ofrece un portal propio para eliminar datos de terceros y el desarrollador no puede garantizar la eliminación directa de registros bajo el control exclusivo de esos servicios. Las solicitudes se evaluarán conforme a la legislación aplicable y a la información efectivamente bajo el control del desarrollador, con orientación sobre los canales del proveedor cuando corresponda. Consulte también los [controles de privacidad de la Cuenta de Google](https://myaccount.google.com/data-and-privacy).
 
 ---
 # 12. Privacidad de los menores
 
-La aplicación no ha sido desarrollada específicamente para menores de 13 años.
+MEG está dirigida al público adulto (18 años o más), conforme al público objetivo declarado en Google Play. No está diseñada para niños ni adolescentes.
 
-El desarrollador no recopila intencionalmente datos personales de menores.
+Google Play ofrece mecanismos para restringir el acceso de los menores identificados por la plataforma. Cuando se aplica a MEG, esta restricción puede limitar la búsqueda, la descarga y las compras en la tienda, pero no garantiza la identificación de todos los menores ni el bloqueo de todas las instalaciones existentes.
 
-Si se identifica un tratamiento involuntario de información que contravenga la legislación aplicable, podrán adoptarse medidas razonables para corregirlo, siempre que sea técnicamente posible.
+La versión actual de MEG no realiza su propia verificación de edad ni integra la API Play Age Signals. Las preferencias de privacidad de UMP no equivalen a la verificación de edad ni a la autorización parental.
+
+El desarrollador no busca recopilar intencionadamente datos personales de niños ni adolescentes. Si un padre, madre o tutor identifica el uso por un menor o un posible tratamiento inadecuado de datos, puede contactar a través de la dirección de la sección 14. Las solicitudes se evaluarán y se adoptarán las medidas pertinentes conforme a la legislación aplicable.
 
 ---
 # 13. Modificaciones de esta Política
@@ -758,7 +768,7 @@ Esta Política de Privacidad puede actualizarse periódicamente para reflejar:
 
 La fecha de la última actualización se indicará al inicio de este documento.
 
-El uso continuado de la aplicación después de la publicación de una versión actualizada de esta Política indica que el usuario ha tomado conocimiento de la versión vigente.
+Cuando lo exija la legislación aplicable, se utilizarán los mecanismos pertinentes de aviso o consentimiento. La publicación de esta Política no sustituye el consentimiento cuando sea necesario.
 
 ---
 # 14. Contacto
